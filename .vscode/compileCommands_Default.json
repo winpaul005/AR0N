@@ -1,0 +1,42 @@
+[
+	{
+		"file": "C:\\Users\\farla\\OneDrive\\Documents\\Unreal Projects\\AR0N\\Source\\AR0N\\AR0N.Build.cs",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.50.35717\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Users\\farla\\OneDrive\\Documents\\Unreal Projects\\AR0N\\.vscode\\compileCommands_Default\\AR0N.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Users\\farla\\OneDrive\\Documents\\Unreal Projects\\AR0N\\Source\\AR0N\\AR0N.cpp",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.50.35717\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Users\\farla\\OneDrive\\Documents\\Unreal Projects\\AR0N\\.vscode\\compileCommands_Default\\AR0N.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Users\\farla\\OneDrive\\Documents\\Unreal Projects\\AR0N\\Source\\AR0N\\AR0N.h",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.50.35717\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Users\\farla\\OneDrive\\Documents\\Unreal Projects\\AR0N\\.vscode\\compileCommands_Default\\AR0N.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Users\\farla\\OneDrive\\Documents\\Unreal Projects\\AR0N\\Source\\AR0N\\C_PlayerCharacter.cpp",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.50.35717\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Users\\farla\\OneDrive\\Documents\\Unreal Projects\\AR0N\\.vscode\\compileCommands_Default\\AR0N.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Users\\farla\\OneDrive\\Documents\\Unreal Projects\\AR0N\\Source\\AR0N\\C_PlayerCharacter.h",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.50.35717\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Users\\farla\\OneDrive\\Documents\\Unreal Projects\\AR0N\\.vscode\\compileCommands_Default\\AR0N.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	}
+]
